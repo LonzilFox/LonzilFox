@@ -12,7 +12,7 @@
 
 <!-- AUTO-PROJECTS:START -->
 
-**13 repositories**
+**14 repositories**
 
 #### 01 // Games & Mods (4)
 
@@ -41,5 +41,9 @@
 - **[TextSplitter](https://github.com/LonzilFox/TextSplitter)** — Source repository
 - **[WebsiteViewer](https://github.com/LonzilFox/WebsiteViewer)** — Source repository
 - **[WeLinkMessageExporter](https://github.com/LonzilFox/WeLinkMessageExporter)** — Source repository
+
+#### 06 // Unclassified (1)
+
+- **[PonyBell_Edge](https://github.com/LonzilFox/PonyBell_Edge)** — Source repository
 
 <!-- AUTO-PROJECTS:END -->
